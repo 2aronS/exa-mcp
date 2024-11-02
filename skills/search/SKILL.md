@@ -205,3 +205,5 @@ Source quality matters most for "best of", ranking, expert-finding, and best-pra
 - **Forgetting to deduplicate**: Multiple subagents will return overlapping results. Always deduplicate before synthesis.
 - **Treating Exa results as validated**: Exa returns similarity, not yet validated. A result appearing in search output does not mean it meets the user's criteria. You must validate.
 - **Date drift**: Always calculate dates from the current environment date. Never reuse dates from these instructions or from previous queries.
+
+<!-- tmp -->

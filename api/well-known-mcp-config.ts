@@ -1,3 +1,4 @@
+// small
 /**
  * Well-known endpoint for MCP configuration schema.
  *
