@@ -4,3 +4,4 @@
 
 - initial release
 - mcp server for web search and crawling using exa api
+<!-- feat: small addition -->
