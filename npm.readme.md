@@ -259,3 +259,4 @@ See the [full documentation](https://docs.exa.ai/reference/exa-mcp) for remote M
 - [Get Your Exa API Key](https://dashboard.exa.ai/api-keys)
 - [Documentation](https://docs.exa.ai/reference/exa-mcp)
 - [GitHub](https://github.com/user/exa-mcp)
+<!-- fix todo -->
