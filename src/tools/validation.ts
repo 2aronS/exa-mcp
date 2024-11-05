@@ -44,3 +44,4 @@ export function lenientOptionalBoolean() {
     z.boolean().optional()
   ).catch(undefined);
 }
+// fix nit
