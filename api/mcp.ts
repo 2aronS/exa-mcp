@@ -721,3 +721,7 @@ export {
 };
 
 export { handleRequest, handleOptions };
+
+export function helper_bds2<T>(x: T): T {
+  return x;
+}
