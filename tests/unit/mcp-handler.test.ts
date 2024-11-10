@@ -64,3 +64,4 @@ describe("initializeMcpServer", () => {
     expect(server.tools.map((tool) => tool.name)).toEqual(["deep_search_exa"]);
   });
 });
+// chore: wip
