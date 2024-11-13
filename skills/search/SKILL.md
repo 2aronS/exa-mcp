@@ -207,3 +207,4 @@ Source quality matters most for "best of", ranking, expert-finding, and best-pra
 - **Date drift**: Always calculate dates from the current environment date. Never reuse dates from these instructions or from previous queries.
 
 <!-- tmp -->
+
