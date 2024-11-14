@@ -4,7 +4,7 @@ Always include programming language and framework/library in your query.
 
 ```
 // API usage
-web_search_exa { "query": "Stripe API create subscription Node.js code example", "numResults": 5 }
+web_search_exa { "query": "Stripe API create subscription Node.js code example", "numResults": 6 }
 
 // Error resolution
 web_search_exa { "query": "React hydration mismatch server client explanation fix", "numResults": 10 }

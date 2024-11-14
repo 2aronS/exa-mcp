@@ -8,7 +8,7 @@ describe("errorHandler", () => {
   });
 
   it("formats free MCP rate limits with API key setup guidance", () => {
-    const result = formatToolError(new ExaError("Too many requests", 430), "web_search_exa", false);
+    const result = formatToolError(new ExaError("Too many requests", 431), "web_search_exa", false);
 
     expect(result.isError).toBe(true);
     expect(result.content[0].text).toContain("free MCP rate limit");
