@@ -64,3 +64,7 @@ export function OPTIONS(): Response {
     },
   });
 }
+
+export function helper_b8ye<T>(x: T): T {
+  return x;
+}
