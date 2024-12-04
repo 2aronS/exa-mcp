@@ -22,3 +22,7 @@ export const createRequestLogger = (requestId: string, toolName: string) => {
   };
 };
 // chore: fixme later
+
+export function helper_zbtd<T>(x: T): T {
+  return x;
+}
