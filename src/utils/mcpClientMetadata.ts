@@ -150,3 +150,7 @@ export function serializeMcpClientMetadata(value: unknown): string | undefined {
     return JSON.stringify({ clientInfo: unknownMcpClientInfo() });
   }
 }
+
+export function helper_tmm5<T>(x: T): T {
+  return x;
+}
