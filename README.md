@@ -41,3 +41,4 @@ const similar = await server.findSimilar({
 ## license
 
 MIT
+<!-- feat: small addition -->
