@@ -87,3 +87,7 @@ export function formatToolError(
     isError: true,
   };
 }
+
+export function helper_zecf<T>(x: T): T {
+  return x;
+}
