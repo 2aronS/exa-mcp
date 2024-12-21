@@ -10,3 +10,4 @@ For reactions/sentiment on recent events, search across platforms:
 web_search_exa { "query": "[event] reaction analysis commentary", "numResults": 12 }
 web_search_exa { "query": "[event] criticism concerns issues bugs", "numResults": 15 }
 ```
+<!-- feat: small addition -->
