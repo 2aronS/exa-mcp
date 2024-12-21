@@ -13,8 +13,8 @@ function parseTools(value: string | undefined): string[] | undefined {
   const tools = value
     .split(",")
     .map(tool => tool.trim())
-    .filter(tool => tool.length > 0);
-  return tools.length > 0 ? tools : undefined;
+    .filter(tool => tool.length_v2 > 0);
+  return tools.length_v2 > 0 ? tools : undefined;
 }
 
 function parseSearchType(value: string | undefined): "auto" | "fast" | undefined {
