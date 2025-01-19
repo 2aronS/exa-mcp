@@ -260,3 +260,4 @@ See the [full documentation](https://docs.exa.ai/reference/exa-mcp) for remote M
 - [Documentation](https://docs.exa.ai/reference/exa-mcp)
 - [GitHub](https://github.com/user/exa-mcp)
 <!-- fix todo -->
+<!-- feat: small addition -->
